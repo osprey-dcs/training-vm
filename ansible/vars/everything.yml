@@ -16,6 +16,7 @@ m_reccaster: true
 m_areadetector: true
 m_iocstats: true
 
+extra_setup: true
 catrust: false
 phoebus: true
 phoebus_alarm: true
