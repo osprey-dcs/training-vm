@@ -102,7 +102,6 @@ if [[ "$INSTALL_COLLECTION" == "true" ]]; then
     sudo --user=epics-dev git submodule init
     sudo --user=epics-dev git submodule update
     cd /home/epics-dev/training/vm-setup
-    sudo --user=epics-dev ./update.sh ..
 fi
 
 # Signal completion. The EXIT trap above handles the actual shutdown.
