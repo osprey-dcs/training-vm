@@ -1,4 +1,4 @@
 [Match]
-enp*
+Name=en*
 [Network]
 DHCP=yes
