@@ -1,0 +1,4 @@
+[Match]
+enp*
+[Network]
+DHCP=yes

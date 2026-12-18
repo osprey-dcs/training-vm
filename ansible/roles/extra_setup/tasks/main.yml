@@ -52,6 +52,10 @@
   ansible.builtin.include_tasks:
     file: bridge_network.yml
       
+- name: Enable DHCP
+  ansible.builtin.include_tasks:
+    file: dhcp.yml
+      
 - name: ensure pages directory exists
   ansible.builtin.file:
     name: "{{ training_vm_homepage_dir }}/pages"
