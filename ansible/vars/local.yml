@@ -10,7 +10,7 @@
 #bluesky: true
 phoebus: true
 archiver_appliance: true
-channelfinder: false
+#channelfinder: true
 iocs: true
 extra_setup: true
 
